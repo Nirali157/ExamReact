@@ -22,7 +22,7 @@ export default function RecipeList() {
     if (sortBy === "name") {
         displayedItems.sort((a, b) => a.title.localeCompare(b.title))
     } else if (sortBy === "date") {
-        displayedItems.sort((a, b) => new Date(b.date) - new Date(a.date))
+        displayedItems.sort((a, b) => new Date(a.date) - new Date(b.date))
     }
 
     const handleEdit = (id) => nav(`/edit/${id}`)
